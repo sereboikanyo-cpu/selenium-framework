@@ -1,0 +1,17 @@
+BasicPages\LoginPageWithWaits.class
+BasicTests\LoginTestWithwaitsAndDataProvider.class
+Base\BaseTest.class
+ExtentReports\ExtentReportManager.class
+BasicTests\LoginTestReadXSLData.class
+BasicPages\LoginPageWithoutWaits.class
+BasicTests\LoginTestWithoutWaitsWithOutDataProvider.class
+Tests\LoginTest.class
+Utilities\Screenshots.class
+ExtentReports\Listener.class
+Utilities\BrowserFactory.class
+BasicBase\BaseTestWithWaits.class
+BasicTests\TestNgAnnotations.class
+Utilities\ReadXSLdata.class
+BasicTests\LoginTestWithoutWaitsWithDataProvider.class
+BasicTests\loginToNdosiWebSite.class
+BasicBase\BaseTestWithoutWaits.class
